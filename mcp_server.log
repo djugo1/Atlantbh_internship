@@ -1,0 +1,771 @@
+2026-02-04 00:23:14,031 - mcp.server.lowlevel.server - DEBUG - Initializing server 'return constant'
+2026-02-04 00:23:14,031 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-04 00:23:14,031 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-04 00:23:14,031 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-04 00:23:14,031 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-04 00:23:14,031 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-04 00:23:14,031 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-04 00:23:14,031 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-04 00:23:14,037 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-04 00:23:30,245 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-04 00:27:07,165 - mcp.server.lowlevel.server - DEBUG - Initializing server 'return constant'
+2026-02-04 00:27:07,165 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-04 00:27:07,165 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-04 00:27:07,165 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-04 00:27:07,165 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-04 00:27:07,165 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-04 00:27:07,165 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-04 00:27:07,165 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-04 00:27:07,171 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-04 00:27:26,655 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-04 00:28:43,136 - mcp.server.lowlevel.server - DEBUG - Initializing server 'return constant'
+2026-02-04 00:28:43,136 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-04 00:28:43,136 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-04 00:28:43,136 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-04 00:28:43,136 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-04 00:28:43,136 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-04 00:28:43,136 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-04 00:28:43,136 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-04 00:28:43,141 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-04 00:28:56,405 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-04 00:29:59,585 - mcp.server.lowlevel.server - DEBUG - Initializing server 'return constant'
+2026-02-04 00:29:59,585 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-04 00:29:59,585 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-04 00:29:59,585 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-04 00:29:59,585 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-04 00:29:59,585 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-04 00:29:59,585 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-04 00:29:59,585 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-04 00:29:59,590 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-04 00:30:25,066 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-04 00:32:23,010 - mcp.server.lowlevel.server - DEBUG - Initializing server 'return constant'
+2026-02-04 00:32:23,011 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-04 00:32:23,011 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-04 00:32:23,011 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-04 00:32:23,011 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-04 00:32:23,011 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-04 00:32:23,011 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-04 00:32:23,011 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-04 00:32:23,015 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-04 00:32:52,753 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-04 00:40:28,427 - mcp.server.lowlevel.server - DEBUG - Initializing server 'return constant'
+2026-02-04 00:40:28,427 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-04 00:40:28,427 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-04 00:40:28,427 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-04 00:40:28,427 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-04 00:40:28,427 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-04 00:40:28,427 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-04 00:40:28,427 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-04 00:40:28,432 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-04 00:41:01,518 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-04 00:50:09,059 - mcp.server.lowlevel.server - DEBUG - Initializing server 'return constant'
+2026-02-04 00:50:09,060 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-04 00:50:09,060 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-04 00:50:09,060 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-04 00:50:09,060 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-04 00:50:09,060 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-04 00:50:09,061 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-04 00:50:09,061 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-04 00:50:09,064 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-04 00:51:06,258 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-04 00:52:19,920 - mcp.server.lowlevel.server - DEBUG - Initializing server 'return constant'
+2026-02-04 00:52:19,920 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-04 00:52:19,920 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-04 00:52:19,920 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-04 00:52:19,920 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-04 00:52:19,920 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-04 00:52:19,920 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-04 00:52:19,920 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-04 00:52:19,923 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-04 00:52:56,792 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-04 00:53:16,659 - mcp.server.lowlevel.server - DEBUG - Initializing server 'return constant'
+2026-02-04 00:53:16,659 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-04 00:53:16,659 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-04 00:53:16,659 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-04 00:53:16,659 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-04 00:53:16,659 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-04 00:53:16,659 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-04 00:53:16,659 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-04 00:53:16,663 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-04 00:53:49,299 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-04 01:02:09,185 - mcp.server.lowlevel.server - DEBUG - Initializing server 'return constant'
+2026-02-04 01:02:09,185 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-04 01:02:09,185 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-04 01:02:09,185 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-04 01:02:09,185 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-04 01:02:09,185 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-04 01:02:09,185 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-04 01:02:09,185 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-04 01:02:09,189 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-04 01:02:35,587 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-10 09:54:27,523 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-10 09:54:27,524 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-10 09:54:27,524 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-10 09:54:27,524 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-10 09:54:27,524 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-10 09:54:27,524 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-10 09:54:27,524 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-10 09:54:27,524 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-10 09:54:27,528 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-10 09:55:21,996 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-10 10:00:52,415 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-10 10:00:52,415 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-10 10:00:52,416 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-10 10:00:52,416 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-10 10:00:52,416 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-10 10:00:52,416 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-10 10:00:52,416 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-10 10:00:52,416 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-10 10:00:52,426 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-10 10:00:52,686 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-10 10:00:52,688 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x10a48a010>
+2026-02-10 10:00:52,688 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2026-02-10 10:00:52,688 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListToolsRequest
+2026-02-10 10:00:52,688 - mcp.server.lowlevel.server - DEBUG - Response sent
+2026-02-10 10:00:52,689 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x10a438210>
+2026-02-10 10:00:52,689 - mcp.server.lowlevel.server - INFO - Processing request of type ListPromptsRequest
+2026-02-10 10:00:52,689 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListPromptsRequest
+2026-02-10 10:00:52,689 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x10a308490>
+2026-02-10 10:00:52,689 - mcp.server.lowlevel.server - INFO - Processing request of type ListResourcesRequest
+2026-02-10 10:00:52,689 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListResourcesRequest
+2026-02-10 10:00:52,689 - mcp.server.fastmcp.resources.resource_manager - DEBUG - Listing resources
+2026-02-10 10:00:52,689 - mcp.server.lowlevel.server - DEBUG - Response sent
+2026-02-10 10:00:52,690 - mcp.server.lowlevel.server - DEBUG - Response sent
+2026-02-10 10:03:11,008 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-10 10:03:11,008 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-10 10:03:11,008 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-10 10:03:11,008 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-10 10:03:11,008 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-10 10:03:11,008 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-10 10:03:11,008 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-10 10:03:11,008 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-10 10:03:11,020 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-10 10:03:16,905 - mcp.server.lowlevel.server - DEBUG - Received message: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value='\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-02-10 10:03:16,906 - mcp.server.lowlevel.server - ERROR - Received exception from stream: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value='\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-02-10 10:03:35,568 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-10 10:03:35,568 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-10 10:03:35,568 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-10 10:03:35,568 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-10 10:03:35,568 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-10 10:03:35,568 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-10 10:03:35,569 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-10 10:03:35,569 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-10 10:03:35,573 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-10 10:03:35,702 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-10 10:03:35,704 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x107ec3e10>
+2026-02-10 10:03:35,704 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2026-02-10 10:03:35,704 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListToolsRequest
+2026-02-10 10:03:35,704 - mcp.server.lowlevel.server - DEBUG - Response sent
+2026-02-10 10:03:35,704 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x107c0c350>
+2026-02-10 10:03:35,704 - mcp.server.lowlevel.server - INFO - Processing request of type ListPromptsRequest
+2026-02-10 10:03:35,704 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListPromptsRequest
+2026-02-10 10:03:35,705 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x107ec3910>
+2026-02-10 10:03:35,705 - mcp.server.lowlevel.server - INFO - Processing request of type ListResourcesRequest
+2026-02-10 10:03:35,705 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListResourcesRequest
+2026-02-10 10:03:35,705 - mcp.server.fastmcp.resources.resource_manager - DEBUG - Listing resources
+2026-02-10 10:03:35,706 - mcp.server.lowlevel.server - DEBUG - Response sent
+2026-02-10 10:03:35,706 - mcp.server.lowlevel.server - DEBUG - Response sent
+2026-02-10 10:04:14,964 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x107f22110>
+2026-02-10 10:04:14,964 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2026-02-10 10:04:14,965 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2026-02-10 10:04:14,965 - __main__ - INFO -  list_all_files_names called
+2026-02-10 10:04:14,965 - __main__ - INFO -  Scanning folder: /Users/dariojugo/Desktop/Atlantbh_internship/Third_month/Examples_for_retrieval
+2026-02-10 10:04:14,965 - __main__ - INFO -  Found 4 files: ['.DS_Store', 'Zagreb_text.rtf', 'Sarajevo_example.rtf', 'Beograd_example_short_text.rtf']
+2026-02-10 10:04:14,967 - mcp.server.lowlevel.server - DEBUG - Response sent
+2026-02-10 10:05:11,063 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x107e47dd0>
+2026-02-10 10:05:11,063 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2026-02-10 10:05:11,064 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2026-02-10 10:05:11,067 - mcp.server.lowlevel.server - DEBUG - Response sent
+2026-02-10 10:05:13,127 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x107987110>
+2026-02-10 10:05:13,127 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2026-02-10 10:05:13,127 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2026-02-10 10:05:13,128 - mcp.server.lowlevel.server - DEBUG - Response sent
+2026-02-10 10:05:15,219 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x1009586d0>
+2026-02-10 10:05:15,219 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2026-02-10 10:05:15,219 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2026-02-10 10:05:15,222 - mcp.server.lowlevel.server - DEBUG - Response sent
+2026-02-10 10:07:39,979 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-10 10:07:39,979 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-10 10:07:39,979 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-10 10:07:39,979 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-10 10:07:39,979 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-10 10:07:39,979 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-10 10:07:39,979 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-10 10:07:39,979 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-10 10:07:39,983 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-10 10:08:17,588 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-17 00:58:32,889 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-17 00:58:32,890 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-17 00:58:32,890 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-17 00:58:32,890 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-17 00:58:32,890 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-17 00:58:32,890 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-17 00:58:32,890 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-17 00:58:32,890 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-17 00:58:32,895 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-17 00:58:53,181 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-17 01:00:29,643 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-17 01:00:29,644 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-17 01:00:29,644 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-17 01:00:29,644 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-17 01:00:29,644 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-17 01:00:29,644 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-17 01:00:29,644 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-17 01:00:29,644 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-17 01:00:29,650 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-17 01:00:34,249 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-17 01:09:46,347 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-17 01:09:46,347 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-17 01:09:46,347 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-17 01:09:46,347 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-17 01:09:46,347 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-17 01:09:46,348 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-17 01:09:46,348 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-17 01:09:46,348 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-17 01:09:46,352 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-17 01:09:54,914 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-17 01:10:36,824 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-17 01:10:36,824 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-17 01:10:36,824 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-17 01:10:36,824 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-17 01:10:36,824 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-17 01:10:36,824 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-17 01:10:36,824 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-17 01:10:36,824 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-17 01:10:36,829 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-17 01:11:06,836 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-17 01:17:04,922 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-17 01:17:04,923 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-17 01:17:04,923 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-17 01:17:04,923 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-17 01:17:04,923 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-17 01:17:04,923 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-17 01:17:04,923 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-17 01:17:04,923 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-17 01:17:04,928 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-17 01:17:19,570 - mcp.server.lowlevel.server - DEBUG - Received message: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value=' \n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-02-17 01:17:19,571 - mcp.server.lowlevel.server - ERROR - Received exception from stream: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value=' \n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-02-17 01:17:20,135 - mcp.server.lowlevel.server - DEBUG - Received message: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value='\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-02-17 01:17:20,136 - mcp.server.lowlevel.server - ERROR - Received exception from stream: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value='\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-02-17 01:17:20,676 - mcp.server.lowlevel.server - DEBUG - Received message: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value='\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-02-17 01:17:20,676 - mcp.server.lowlevel.server - ERROR - Received exception from stream: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value='\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-02-17 01:19:16,655 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-17 01:19:16,655 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-17 01:19:16,655 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-17 01:19:16,655 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-17 01:19:16,655 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-17 01:19:16,655 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-17 01:19:16,655 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-17 01:19:16,655 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-17 01:19:16,659 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-17 01:19:39,087 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-17 01:29:46,506 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-17 01:29:46,507 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-17 01:29:46,507 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-17 01:29:46,507 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-17 01:29:46,507 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-17 01:29:46,507 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-17 01:29:46,507 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-17 01:29:46,507 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-17 01:29:46,512 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-17 01:30:10,490 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-17 01:30:10,493 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x103707a10>
+2026-02-17 01:30:10,493 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2026-02-17 01:30:10,493 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2026-02-17 01:30:10,493 - mcp.server.lowlevel.server - DEBUG - Tool cache miss for list_all_files_names, refreshing cache
+2026-02-17 01:30:10,494 - __main__ - INFO -  list_all_files_names called
+2026-02-17 01:30:10,494 - __main__ - INFO -  Scanning folder: /Users/dariojugo/Desktop/Atlantbh_internship/Third_month/Examples_for_retrieval
+2026-02-17 01:30:10,494 - __main__ - INFO -  Found 4 files: ['.DS_Store', 'Zagreb_text.rtf', 'Sarajevo_example.rtf', 'Beograd_example_short_text.rtf']
+2026-02-17 01:30:10,496 - mcp.server.lowlevel.server - DEBUG - Response sent
+2026-02-17 01:30:10,497 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x1037146d0>
+2026-02-17 01:30:10,498 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2026-02-17 01:30:10,498 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListToolsRequest
+2026-02-17 01:30:10,498 - mcp.server.lowlevel.server - DEBUG - Response sent
+2026-02-17 01:32:50,022 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-17 01:32:50,022 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-17 01:32:50,022 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-17 01:32:50,022 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-17 01:32:50,022 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-17 01:32:50,022 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-17 01:32:50,022 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-17 01:32:50,022 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-17 01:32:50,027 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-17 01:34:06,229 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-17 01:34:06,229 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-17 01:34:06,229 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-17 01:34:06,229 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-17 01:34:06,229 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-17 01:34:06,229 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-17 01:34:06,229 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-17 01:34:06,230 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-17 01:34:06,233 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-17 01:34:23,142 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-17 01:34:23,144 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x107bb2750>
+2026-02-17 01:34:23,145 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2026-02-17 01:34:23,145 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2026-02-17 01:34:23,145 - mcp.server.lowlevel.server - DEBUG - Tool cache miss for list_all_files_names, refreshing cache
+2026-02-17 01:34:23,145 - __main__ - INFO -  list_all_files_names called
+2026-02-17 01:34:23,145 - __main__ - INFO -  Scanning folder: /Users/dariojugo/Desktop/Atlantbh_internship/Third_month/Examples_for_retrieval
+2026-02-17 01:34:23,146 - __main__ - INFO -  Found 4 files: ['.DS_Store', 'Zagreb_text.rtf', 'Sarajevo_example.rtf', 'Beograd_example_short_text.rtf']
+2026-02-17 01:34:23,148 - mcp.server.lowlevel.server - DEBUG - Response sent
+2026-02-17 01:34:23,150 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x107d5c150>
+2026-02-17 01:34:23,150 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2026-02-17 01:34:23,150 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListToolsRequest
+2026-02-17 01:34:23,151 - mcp.server.lowlevel.server - DEBUG - Response sent
+2026-02-17 01:41:30,208 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-17 01:41:30,208 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-17 01:41:30,208 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-17 01:41:30,208 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-17 01:41:30,208 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-17 01:41:30,208 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-17 01:41:30,208 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-17 01:41:30,208 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-17 01:41:30,212 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-17 01:41:49,101 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-17 01:41:49,103 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x105dbe6d0>
+2026-02-17 01:41:49,103 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2026-02-17 01:41:49,104 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2026-02-17 01:41:49,104 - mcp.server.lowlevel.server - DEBUG - Tool cache miss for list_all_files_names, refreshing cache
+2026-02-17 01:41:49,104 - __main__ - INFO -  list_all_files_names called
+2026-02-17 01:41:49,104 - __main__ - INFO -  Scanning folder: /Users/dariojugo/Desktop/Atlantbh_internship/Third_month/Examples_for_retrieval
+2026-02-17 01:41:49,105 - __main__ - INFO -  Found 4 files: ['.DS_Store', 'Zagreb_text.rtf', 'Sarajevo_example.rtf', 'Beograd_example_short_text.rtf']
+2026-02-17 01:41:49,107 - mcp.server.lowlevel.server - DEBUG - Response sent
+2026-02-17 01:41:49,109 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x105dbe250>
+2026-02-17 01:41:49,109 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2026-02-17 01:41:49,109 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListToolsRequest
+2026-02-17 01:41:49,109 - mcp.server.lowlevel.server - DEBUG - Response sent
+2026-02-17 01:49:04,136 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-17 01:49:04,136 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-17 01:49:04,136 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-17 01:49:04,136 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-17 01:49:04,136 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-17 01:49:04,136 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-17 01:49:04,136 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-17 01:49:04,136 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-17 01:49:04,140 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-17 01:49:16,552 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-17 01:53:27,412 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-17 01:53:27,412 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-17 01:53:27,412 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-17 01:53:27,412 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-17 01:53:27,412 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-17 01:53:27,412 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-17 01:53:27,412 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-17 01:53:27,412 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-17 01:53:27,417 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-17 01:53:42,825 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-17 01:56:25,764 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-17 01:56:25,764 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-17 01:56:25,764 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-17 01:56:25,764 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-17 01:56:25,764 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-17 01:56:25,764 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-17 01:56:25,764 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-17 01:56:25,764 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-17 01:56:25,768 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-17 01:56:39,610 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-17 02:02:41,081 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-17 02:02:41,082 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-17 02:02:41,082 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-17 02:02:41,082 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-17 02:02:41,082 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-17 02:02:41,082 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-17 02:02:41,082 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-17 02:02:41,082 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-17 02:02:41,087 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-17 02:03:38,032 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-17 02:05:50,851 - mcp.server.lowlevel.server - DEBUG - Received message: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value='\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-02-17 02:05:50,853 - mcp.server.lowlevel.server - ERROR - Received exception from stream: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value='\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-02-17 02:05:51,007 - mcp.server.lowlevel.server - DEBUG - Received message: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value='\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-02-17 02:05:51,007 - mcp.server.lowlevel.server - ERROR - Received exception from stream: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value='\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-02-17 02:05:51,352 - mcp.server.lowlevel.server - DEBUG - Received message: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value='\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-02-17 02:05:51,352 - mcp.server.lowlevel.server - ERROR - Received exception from stream: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value='\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-02-17 02:05:51,750 - mcp.server.lowlevel.server - DEBUG - Received message: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value='\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-02-17 02:05:51,750 - mcp.server.lowlevel.server - ERROR - Received exception from stream: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value='\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-02-17 02:05:51,942 - mcp.server.lowlevel.server - DEBUG - Received message: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value='\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-02-17 02:05:51,943 - mcp.server.lowlevel.server - ERROR - Received exception from stream: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value='\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-02-17 02:05:52,078 - mcp.server.lowlevel.server - DEBUG - Received message: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value='\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-02-17 02:05:52,078 - mcp.server.lowlevel.server - ERROR - Received exception from stream: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value='\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-02-17 02:06:32,068 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-17 02:06:32,068 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-17 02:06:32,068 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-17 02:06:32,068 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-17 02:06:32,068 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-17 02:06:32,068 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-17 02:06:32,068 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-17 02:06:32,068 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-17 02:06:32,073 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-17 02:06:53,947 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-20 01:13:15,910 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-20 01:13:15,910 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-20 01:13:15,910 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-20 01:13:15,910 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-20 01:13:15,910 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-20 01:13:15,910 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-20 01:13:15,910 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-20 01:13:15,910 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-20 01:15:15,982 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-20 01:15:15,982 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-20 01:15:15,982 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-20 01:15:15,983 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-20 01:15:15,983 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-20 01:15:15,983 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-20 01:15:15,983 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-20 01:15:15,983 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-20 01:15:15,988 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-20 01:23:46,904 - mcp.server.lowlevel.server - DEBUG - Received message: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value='\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-02-20 01:23:46,906 - mcp.server.lowlevel.server - ERROR - Received exception from stream: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value='\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-02-20 01:23:47,056 - mcp.server.lowlevel.server - DEBUG - Received message: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value='\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-02-20 01:23:47,057 - mcp.server.lowlevel.server - ERROR - Received exception from stream: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value='\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-02-20 01:23:47,217 - mcp.server.lowlevel.server - DEBUG - Received message: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value='\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-02-20 01:23:47,218 - mcp.server.lowlevel.server - ERROR - Received exception from stream: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value='\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-02-20 01:28:18,337 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-20 01:28:18,337 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-20 01:28:18,337 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-20 01:28:18,337 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-20 01:28:18,337 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-20 01:28:18,337 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-20 01:28:18,337 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-20 01:28:18,337 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-20 01:28:18,342 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-20 01:29:20,671 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-20 01:31:23,607 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-20 01:31:23,607 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-20 01:31:23,607 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-20 01:31:23,607 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-20 01:31:23,607 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-20 01:31:23,607 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-20 01:31:23,607 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-20 01:31:23,607 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-20 01:31:23,612 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-20 01:31:27,799 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-20 01:31:27,799 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-20 01:31:27,800 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-20 01:31:27,800 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-20 01:31:27,800 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-20 01:31:27,800 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-20 01:31:27,800 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-20 01:31:27,800 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-20 01:31:27,804 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-20 01:31:31,020 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-20 01:31:44,564 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-20 01:32:47,874 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-20 01:32:47,874 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-20 01:32:47,874 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-20 01:32:47,874 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-20 01:32:47,874 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-20 01:32:47,874 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-20 01:32:47,874 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-20 01:32:47,874 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-20 01:32:47,881 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-20 01:33:07,430 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-20 01:33:07,431 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-20 01:33:07,431 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-20 01:33:07,431 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-20 01:33:07,431 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-20 01:33:07,431 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-20 01:33:07,431 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-20 01:33:07,431 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-20 01:33:07,436 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-20 01:33:26,651 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-20 01:33:37,282 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-20 01:53:03,134 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-20 01:53:03,135 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-20 01:53:03,135 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-20 01:53:03,135 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-20 01:53:03,135 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-20 01:53:03,135 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-20 01:53:03,135 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-20 01:53:03,135 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-20 01:53:03,140 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-20 01:55:39,053 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-20 01:59:51,045 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-20 01:59:51,045 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-20 01:59:51,045 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-20 01:59:51,045 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-20 01:59:51,045 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-20 01:59:51,045 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-20 01:59:51,045 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-20 01:59:51,045 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-20 01:59:51,050 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-20 02:02:20,940 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-20 02:03:05,616 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-20 02:03:05,616 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-20 02:03:05,616 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-20 02:03:05,616 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-20 02:03:05,617 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-20 02:03:05,617 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-20 02:03:05,617 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-20 02:03:05,617 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-20 02:03:05,621 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-20 02:03:16,158 - mcp.server.lowlevel.server - DEBUG - Received message: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value='\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-02-20 02:03:16,159 - mcp.server.lowlevel.server - ERROR - Received exception from stream: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value='\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-02-20 02:03:24,613 - mcp.server.lowlevel.server - DEBUG - Received message: 1 validation error for JSONRPCMessage
+  Invalid JSON: expected ident at line 1 column 2 [type=json_invalid, input_value='test\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-02-20 02:03:24,614 - mcp.server.lowlevel.server - ERROR - Received exception from stream: 1 validation error for JSONRPCMessage
+  Invalid JSON: expected ident at line 1 column 2 [type=json_invalid, input_value='test\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-02-20 02:03:47,158 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-20 02:03:47,158 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-20 02:03:47,158 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-20 02:03:47,158 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-20 02:03:47,158 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-20 02:03:47,158 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-20 02:03:47,158 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-20 02:03:47,158 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-20 02:03:47,162 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-20 02:05:08,758 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-20 02:05:08,761 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x103154990>
+2026-02-20 02:05:08,762 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2026-02-20 02:05:08,762 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2026-02-20 02:05:08,762 - mcp.server.lowlevel.server - DEBUG - Tool cache miss for list_all_files_names, refreshing cache
+2026-02-20 02:05:08,763 - __main__ - INFO -  list_all_files_names called FROM MCP SEVER
+2026-02-20 02:05:08,764 - __main__ - INFO -  Scanning folder: /Users/dariojugo/Desktop/Atlantbh_internship/Third_month/Examples_for_retrieval
+2026-02-20 02:05:08,765 - __main__ - INFO -  Found 4 files: ['.DS_Store', 'Zagreb_text.rtf', 'Sarajevo_example.rtf', 'Beograd_example_short_text.rtf']
+2026-02-20 02:05:08,770 - mcp.server.lowlevel.server - DEBUG - Response sent
+2026-02-20 02:05:08,773 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x1035ad750>
+2026-02-20 02:05:08,773 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2026-02-20 02:05:08,773 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListToolsRequest
+2026-02-20 02:05:08,774 - mcp.server.lowlevel.server - DEBUG - Response sent
+2026-02-20 02:14:03,287 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x103586c10>
+2026-02-20 02:14:03,289 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2026-02-20 02:14:03,289 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2026-02-20 02:14:03,289 - __main__ - INFO -  list_all_files_names called FROM MCP SEVER
+2026-02-20 02:14:03,289 - __main__ - INFO -  Scanning folder: /Users/dariojugo/Desktop/Atlantbh_internship/Third_month/Examples_for_retrieval
+2026-02-20 02:14:03,290 - __main__ - INFO -  Found 4 files: ['.DS_Store', 'Zagreb_text.rtf', 'Sarajevo_example.rtf', 'Beograd_example_short_text.rtf']
+2026-02-20 02:14:03,293 - mcp.server.lowlevel.server - DEBUG - Response sent
+2026-02-20 02:14:15,395 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x1035c0310>
+2026-02-20 02:14:15,395 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2026-02-20 02:14:15,395 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2026-02-20 02:14:15,396 - mcp.server.lowlevel.server - DEBUG - Response sent
+2026-02-20 02:14:43,050 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x1035b85d0>
+2026-02-20 02:14:43,050 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2026-02-20 02:14:43,051 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2026-02-20 02:14:43,051 - mcp.server.lowlevel.server - DEBUG - Response sent
+2026-02-20 02:14:57,823 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x103291e90>
+2026-02-20 02:14:57,824 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2026-02-20 02:14:57,824 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2026-02-20 02:14:57,824 - mcp.server.lowlevel.server - DEBUG - Response sent
+2026-02-20 02:15:17,454 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x10361b5d0>
+2026-02-20 02:15:17,454 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2026-02-20 02:15:17,454 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2026-02-20 02:15:17,455 - mcp.server.lowlevel.server - DEBUG - Response sent
+2026-02-20 02:15:32,897 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x1035b86d0>
+2026-02-20 02:15:32,897 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2026-02-20 02:15:32,897 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2026-02-20 02:15:32,898 - mcp.server.lowlevel.server - DEBUG - Response sent
+2026-02-20 02:15:49,554 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x1035efb90>
+2026-02-20 02:15:49,555 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2026-02-20 02:15:49,555 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2026-02-20 02:15:49,556 - mcp.server.lowlevel.server - DEBUG - Response sent
+2026-02-20 02:22:59,811 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-20 02:22:59,811 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-20 02:22:59,811 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-20 02:22:59,811 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-20 02:22:59,811 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-20 02:22:59,811 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-20 02:22:59,811 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-20 02:22:59,812 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-20 02:22:59,816 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-20 02:27:24,940 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-20 02:28:10,807 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-20 02:28:10,807 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-20 02:28:10,807 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-20 02:28:10,807 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-20 02:28:10,807 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-20 02:28:10,807 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-20 02:28:10,807 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-20 02:28:10,807 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-20 02:28:10,812 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-20 02:30:41,761 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-20 02:33:23,832 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-20 02:33:23,832 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-20 02:33:23,833 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-20 02:33:23,833 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-20 02:33:23,833 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-20 02:33:23,833 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-20 02:33:23,833 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-20 02:33:23,833 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-20 02:33:23,837 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-20 02:35:30,287 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-20 02:36:11,447 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-20 02:36:11,449 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-20 02:36:11,449 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-20 02:36:11,449 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-20 02:36:11,449 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-20 02:36:11,449 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-20 02:36:11,449 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-20 02:36:11,449 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-20 02:36:11,453 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-20 02:39:00,351 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-20 02:39:00,354 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x107a9e910>
+2026-02-20 02:39:00,354 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2026-02-20 02:39:00,355 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2026-02-20 02:39:00,355 - mcp.server.lowlevel.server - DEBUG - Tool cache miss for list_all_files_names, refreshing cache
+2026-02-20 02:39:00,356 - __main__ - INFO -  list_all_files_names called FROM MCP SEVER
+2026-02-20 02:39:00,356 - __main__ - INFO -  Scanning folder: /Users/dariojugo/Desktop/Atlantbh_internship/Third_month/Examples_for_retrieval
+2026-02-20 02:39:00,357 - __main__ - INFO -  Found 4 files: ['.DS_Store', 'Zagreb_text.rtf', 'Sarajevo_example.rtf', 'Beograd_example_short_text.rtf']
+2026-02-20 02:39:00,360 - mcp.server.lowlevel.server - DEBUG - Response sent
+2026-02-20 02:39:00,364 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x1079047d0>
+2026-02-20 02:39:00,364 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2026-02-20 02:39:00,364 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListToolsRequest
+2026-02-20 02:39:00,365 - mcp.server.lowlevel.server - DEBUG - Response sent
+2026-02-20 02:39:10,098 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x107b03250>
+2026-02-20 02:39:10,099 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2026-02-20 02:39:10,099 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2026-02-20 02:39:10,100 - mcp.server.lowlevel.server - DEBUG - Response sent
+2026-02-23 21:25:35,650 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-23 21:25:35,651 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-23 21:25:35,651 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-23 21:25:35,651 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-23 21:25:35,651 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-23 21:25:35,651 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-23 21:25:35,651 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-23 21:25:35,651 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-23 21:25:35,651 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-23 21:25:35,651 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-23 21:25:35,651 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-23 21:25:35,651 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-23 21:25:35,651 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-23 21:25:35,651 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-23 21:25:35,651 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-23 21:25:35,651 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-23 21:25:35,656 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-23 21:25:35,656 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-23 21:25:35,660 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-23 21:27:43,902 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-23 21:28:05,639 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-23 21:28:05,640 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-23 21:28:05,640 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-23 21:28:05,640 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-23 21:28:05,640 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-23 21:28:05,640 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-23 21:28:05,641 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-23 21:28:05,641 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-23 21:28:05,645 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-23 21:28:05,648 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-23 21:31:04,009 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-23 21:31:04,010 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-23 21:31:04,010 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-23 21:31:04,010 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-23 21:31:04,010 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-23 21:31:04,010 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-23 21:31:04,010 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-23 21:31:04,010 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-23 21:31:04,016 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-23 21:31:04,020 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-23 21:31:04,021 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x10347a210>
+2026-02-23 21:31:04,021 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2026-02-23 21:31:04,021 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListToolsRequest
+2026-02-23 21:31:04,021 - mcp.server.lowlevel.server - DEBUG - Response sent
+2026-02-23 21:39:19,484 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-23 21:39:19,484 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-23 21:39:19,484 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-23 21:39:19,484 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-23 21:39:19,484 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-23 21:39:19,484 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-23 21:39:19,484 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-23 21:39:19,484 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-23 21:39:19,488 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-23 21:39:19,491 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-23 21:39:19,493 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x103397190>
+2026-02-23 21:39:19,493 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2026-02-23 21:39:19,493 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListToolsRequest
+2026-02-23 21:39:19,493 - mcp.server.lowlevel.server - DEBUG - Response sent
+2026-02-23 21:44:46,798 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-23 21:44:46,798 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-23 21:44:46,798 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-23 21:44:46,798 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-23 21:44:46,798 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-23 21:44:46,798 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-23 21:44:46,798 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-23 21:44:46,798 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-23 21:44:46,803 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-23 21:44:46,807 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-23 21:44:46,808 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x103642510>
+2026-02-23 21:44:46,808 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2026-02-23 21:44:46,808 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListToolsRequest
+2026-02-23 21:44:46,808 - mcp.server.lowlevel.server - DEBUG - Response sent
+2026-02-23 21:46:05,073 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x103970190>
+2026-02-23 21:46:05,073 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2026-02-23 21:46:05,073 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2026-02-23 21:46:05,074 - mcp.server.lowlevel.server - DEBUG - Response sent
+2026-02-23 23:58:28,763 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Fetching the files from a specific folder'
+2026-02-23 23:58:28,763 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2026-02-23 23:58:28,763 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2026-02-23 23:58:28,763 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2026-02-23 23:58:28,763 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2026-02-23 23:58:28,763 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2026-02-23 23:58:28,763 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2026-02-23 23:58:28,764 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2026-02-23 23:58:28,768 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-02-23 23:58:28,773 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-02-23 23:58:28,773 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x109b89990>
+2026-02-23 23:58:28,773 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2026-02-23 23:58:28,774 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2026-02-23 23:58:28,774 - mcp.server.lowlevel.server - DEBUG - Tool cache miss for list_all_files_names, refreshing cache
+2026-02-23 23:58:28,774 - __main__ - INFO -  list_all_files_names called FROM MCP SEVER
+2026-02-23 23:58:28,774 - __main__ - INFO -  Scanning folder: /Users/dariojugo/Desktop/Atlantbh_internship/Third_month/Examples_for_retrieval
+2026-02-23 23:58:28,775 - __main__ - INFO -  Found 4 files: ['.DS_Store', 'Zagreb_text.rtf', 'Sarajevo_example.rtf', 'Beograd_example_short_text.rtf']
+2026-02-23 23:58:28,776 - mcp.server.lowlevel.server - DEBUG - Response sent
+2026-02-23 23:58:28,777 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x109ba0150>
+2026-02-23 23:58:28,777 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2026-02-23 23:58:28,777 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListToolsRequest
+2026-02-23 23:58:28,777 - mcp.server.lowlevel.server - DEBUG - Response sent
